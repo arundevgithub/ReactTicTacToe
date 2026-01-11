@@ -1,0 +1,96 @@
+html, body, #root {
+	height: 100%;
+	margin: 0;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.app {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	padding: 20px;
+}
+
+h1 {
+	color: white;
+	font-size: 3rem;
+	margin-bottom: 2rem;
+	text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.game {
+	background: white;
+	border-radius: 15px;
+	padding: 2rem;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.game-info {
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+
+.status {
+	font-size: 1.5rem;
+	font-weight: bold;
+	margin-bottom: 1rem;
+	color: #333;
+}
+
+.reset-button {
+	background: #667eea;
+	color: white;
+	border: none;
+	padding: 12px 24px;
+	font-size: 1rem;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: background 0.3s ease;
+}
+
+.reset-button:hover {
+	background: #5a6fd8;
+}
+
+.board {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-gap: 8px;
+	width: 300px;
+	height: 300px;
+}
+
+.square {
+	background: #f8f9fa;
+	border: 2px solid #dee2e6;
+	font-size: 2rem;
+	font-weight: bold;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	border-radius: 8px;
+}
+
+.square:hover {
+	background: #e9ecef;
+	border-color: #667eea;
+}
+
+.square:disabled {
+	cursor: not-allowed;
+	opacity: 0.6;
+}
+
+.square:not(:disabled):hover {
+	transform: scale(1.05);
+	box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.square.win {
+	background: #fff3cd;
+	border-color: #f0ad4e;
+	box-shadow: 0 0 0 3px rgba(240, 173, 78, 0.35);
+}
+
